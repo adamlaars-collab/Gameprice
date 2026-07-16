@@ -459,3 +459,4 @@ function setPlatform(plat) {
 </script>
 </body>
 </html>
+<img src="1000042346.png" alt="Logo GamePrice" width="120">
